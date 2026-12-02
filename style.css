@@ -7,7 +7,7 @@ body{
 h1{
     color: white;
 }
-h4{
+.header h4{
     color : hwb(210deg 71.76% 0.78%);
 }
 div.header{
@@ -29,7 +29,7 @@ a{
     color: white;
     text-decoration: none;
 }
-#about-me{
+#about-me, #my-skills, #my-experience, #contact-me{
     width: 100%;
     background-color: white;
     border: 1px solid white;
@@ -42,9 +42,24 @@ h2{
 }
 img.image-profile{
     border-radius: 250px;
-    /* float: left; */
-    /* margin-right: 20px; */
 }
-.clearfix{
-    clear: both;
+button{
+    background-color: hwb(206.67deg 4.31% 32.16%);
+    border: 1px solid white;
+    border-radius: 9px;
+    padding: 15px 25px;
+}
+
+.card-skill1,.card-skill2, .card-skill3, .card-skill4, .card-skill5{
+    padding: 20px 40px;
+    border: 1px solid hwb(213.1deg 87.84% 0.78%);
+    border-radius: 15px;
+    margin: 10px 0;
+    width: 18%;
+    display: inline-block;
+    background-color: hwb(216deg 98.04% 0%);
+}
+.card-skill1 h4,.card-skill2 h4, .card-skill3 h4, .card-skill4 h4, .card-skill5 h4{
+    color: hwb(206.67deg 4.31% 32.16%)
+;
 }
