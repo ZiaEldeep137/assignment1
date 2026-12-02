@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: hwb(214.29deg 95.29% 1.96%);
+}
+h1{
+    color: white;
+}
+h4{
+    color : hwb(210deg 71.76% 0.78%);
+}
+div.header{
+    width: 100%;
+    text-align: center;
+    background-color: hwb(210.91deg 9.41% 51.76%);
+    padding: 20px 40px;
+    border-radius: 15px;
+}
+div.about, div.skill, div.experience, div.contact{
+    display: inline-block;
+    margin: 0 10px;
+    border: 1px solid hwb(210.71deg 22.75% 44.31%);
+    background-color: hwb(210.99deg 16.47% 47.84%);
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+#about-me{
+    width: 100%;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 15px;
+    margin: 20px 0;
+    padding: 20px 40px;
+}
+h2{
+    color: hwb(217.41deg 12.55% 54.12%);
+}
+img.image-profile{
+    border-radius: 250px;
+    /* float: left; */
+    /* margin-right: 20px; */
+}
+.clearfix{
+    clear: both;
+}
