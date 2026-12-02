@@ -29,7 +29,7 @@ a{
     color: white;
     text-decoration: none;
 }
-#about-me, #my-skills, #my-experience, #contact-me{
+#about-me, #my-skills, #experience, #contact-me{
     width: 100%;
     background-color: white;
     border: 1px solid white;
@@ -58,7 +58,7 @@ button{
     width: 18%;
     height: 200px;
     display: inline-block;
-    vertical-align: top;  //this proberty i have searched for it through ai
+    vertical-align: top;  /*this proberty i have searched for it through ai */
     background-color: hwb(216deg 98.04% 0%);
 }
 .card-skill1 h4,.card-skill2 h4, .card-skill3 h4, .card-skill4 h4, .card-skill5 h4{
