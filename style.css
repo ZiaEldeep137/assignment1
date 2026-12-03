@@ -62,6 +62,35 @@ button{
     background-color: hwb(216deg 98.04% 0%);
 }
 .card-skill1 h4,.card-skill2 h4, .card-skill3 h4, .card-skill4 h4, .card-skill5 h4{
-    color: hwb(206.67deg 4.31% 32.16%)
-;
+    color: hwb(206.67deg 4.31% 32.16%);
+}
+.experience1{
+    width: 100%;
+    background-color: hwb(270deg 99.25% 1.18%);
+    border: 1px solid hwb(214.55deg 86.67% 0.39%);
+    border-radius: 15px;
+    border-left: 3px solid hwb(206.42deg 5.88% 31.76%);
+    padding: 20px 40px;
+    margin: 15px 0;
+}
+.img-container{
+    width: 120px;
+    border: 1px solid hwb(214.55deg 86.67% 0.39%);
+    border-radius: 15px;
+    padding: 10px;
+}
+.experience1 img{
+    width: 100%;
+    height: 100px;
+    border-radius: 250px; 
+}
+.experience1 h4{
+    color: hwb(213.81deg 18.82% 31.76%);
+}
+#contact-me{
+    background-color: hwb(210.91deg 9.41% 51.76%);
+    color: white;
+}
+#contact-me h2{
+    color: white;
 }
