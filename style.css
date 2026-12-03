@@ -45,7 +45,7 @@ img.image-profile{
 }
 button{
     background-color: hwb(206.67deg 4.31% 32.16%);
-    border: 1px solid white;
+    border: 1px solid transparent;
     border-radius: 9px;
     padding: 15px 25px;
 }
@@ -93,4 +93,18 @@ button{
 }
 #contact-me h2{
     color: white;
+}
+.contact-info button{
+    background-color: hwb(210.68deg 18.82% 46.67%);
+}
+.footer{
+    width: 100%;
+    background-color: hwb(215.22deg 2.75% 79.22%);
+    color: white;
+    text-align: center;
+    padding: 20px 40px;
+    border-radius: 15px;
+}
+span{
+    color: hwb(205deg 47.45% 0.78%);
 }
