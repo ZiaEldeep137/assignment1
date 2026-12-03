@@ -42,6 +42,11 @@ h2{
 }
 img.image-profile{
     border-radius: 250px;
+    float: left;
+    margin: 0 20px 20px 0;
+}
+.content , experience1 {
+    overflow: hidden;
 }
 button{
     background-color: hwb(206.67deg 4.31% 32.16%);
@@ -78,10 +83,12 @@ button{
     border: 1px solid hwb(214.55deg 86.67% 0.39%);
     border-radius: 15px;
     padding: 10px;
+    float: left;
+    margin: 10px 20px 20px 0;
 }
 .experience1 img{
     width: 100%;
-    height: 100px;
+    height: 70px;
     border-radius: 250px; 
 }
 .experience1 h4{
