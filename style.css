@@ -103,6 +103,7 @@ button{
 }
 .contact-info button{
     background-color: hwb(210.68deg 18.82% 46.67%);
+    margin: 0 4px;
 }
 .footer{
     width: 100%;
